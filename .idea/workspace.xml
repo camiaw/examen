@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="90cd820d-dca2-4bf5-ae0d-9ee4483fc956" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/Examen.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/static/estilos.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/templates/ejercicio01.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/templates/ejercicio02.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/templates/index.html" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+        <option value="HTML File" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.000000000388868" />
+      <entry key="MS500" value="1.0131208045772522" />
+      <entry key="S2" value="1.3384465697631147" />
+      <entry key="S5" value="1.6483298934878272" />
+      <entry key="S10" value="1.8051893525673492" />
+      <entry key="S30" value="1.9303206789319711" />
+      <entry key="S60" value="1.9645313260501034" />
+      <entry key="M2" value="1.982105557488656" />
+      <entry key="M5" value="1.9928034266256323" />
+      <entry key="M10" value="1.9963952160792586" />
+      <entry key="M15" value="1.997595364571753" />
+      <entry key="M30" value="1.9987969586316094" />
+      <entry key="H1" value="1.999398298293333" />
+      <entry key="H2" value="1.999699103877428" />
+      <entry key="H4" value="1.9998495406197017" />
+      <entry key="D1" value="1.9999749218643874" />
+      <entry key="W1" value="1.9999964173706926" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="0.0" />
+      <entry key="S30" value="0.0" />
+      <entry key="S60" value="0.0" />
+      <entry key="M2" value="0.0" />
+      <entry key="M5" value="0.0" />
+      <entry key="M10" value="0.0" />
+      <entry key="M15" value="0.0" />
+      <entry key="M30" value="0.0" />
+      <entry key="H1" value="0.0" />
+      <entry key="H2" value="0.0" />
+      <entry key="H4" value="0.0" />
+      <entry key="D1" value="0.0" />
+      <entry key="W1" value="0.0" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.9075191555241108" />
+      <entry key="MS500" value="0.9923447328791767" />
+      <entry key="S2" value="1.3230988607261152" />
+      <entry key="S5" value="1.6382634743114486" />
+      <entry key="S10" value="1.7991565573005557" />
+      <entry key="S30" value="1.928043275013973" />
+      <entry key="S60" value="1.963356151631046" />
+      <entry key="M2" value="1.981508598600554" />
+      <entry key="M5" value="1.9925623606914693" />
+      <entry key="M10" value="1.9962742999204957" />
+      <entry key="M15" value="1.9975146684373881" />
+      <entry key="M30" value="1.9987565678313555" />
+      <entry key="H1" value="1.9993780922001512" />
+      <entry key="H2" value="1.9996889981563493" />
+      <entry key="H4" value="1.999844487090387" />
+      <entry key="D1" value="1.999974079516603" />
+      <entry key="W1" value="1.9999962970330196" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 3,
+  "fromUser": false
+}]]></component>
+  <component name="ProjectId" id="3MoMezmAuJ6RJ9HUYddXjBBD4TD" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ASKED_SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "DefaultHtmlFileTemplate": "HTML File",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "git-widget-placeholder": "master",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-9e1d95ea72ba-e0583fc556d1-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-263.7307.329" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="90cd820d-dca2-4bf5-ae0d-9ee4483fc956" name="Changes" comment="" />
+      <created>1796012566835</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1796012566835</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
